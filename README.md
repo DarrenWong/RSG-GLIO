@@ -2,6 +2,11 @@
 
 This repo will contains the data of  our submitted paper: **Roadside GNSS Aided Multi-Sensor Integrated Positioning for Vehicle Positioning in Urban Areas** . It is part of the project [V2X Cooperative Navigation](https://sites.google.com/view/v2x-cooperative-navigation).
 
+## News
+
+**16 June 2025**: We are pleased to share that our paper has been accepted to IEEE IROS 2025. We are currently organizing our data and will be releasing it soon!
+
+
 <p align="center">
   <img width="65%" src="img/system_overview.png">
 </p>
