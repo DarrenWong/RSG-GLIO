@@ -54,7 +54,10 @@ Roadside GNSS
 
 ### Static Data
 
-To be added
+| name | duration | ECEF pose | format |  link | 
+| :--: | :------: | :------: | :--: | :--: |
+| onboard | 3-hour |-2419083.1267, 5379829.3278, 2418000.2916 [location](https://maps.app.goo.gl/5FTZYVNuGK3n6ZdG8) |RINEX | [Data](https://www.dropbox.com/scl/fi/088f3kww5w3e1mkwc0rnp/rover_3h.obs?rlkey=isgxtrc1xkxcsnbbm9lb0h6jo&st=ngekjf2n&dl=0)|
+| RSG_west| 3-hour|  -2419085.3593, 5379829.9798, 2417999.3844 [location](https://maps.app.goo.gl/PQLComrK1JYVhrFy7) |RINEX | [Data](https://www.dropbox.com/scl/fi/7r86wuagb5lhi1rvcvt6l/roadside_3h.obs?rlkey=yyxgbowe7aq22u6hkc68a2xyg&st=e05oodrx&dl=0)|
 
 ## Run data 
 
