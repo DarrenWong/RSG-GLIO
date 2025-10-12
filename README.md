@@ -35,7 +35,7 @@ The dataset is released as rosbag and the RINEX files.
 ### Dynamic Data
 | name | duration | size | link | 
 | :--: | :------: | :--: | :--: |
-| vehicle_data_20240312 | 240s | 3.0 GB | [ROSBAG](https://www.dropbox.com/scl/fi/zs47pwwlqsmy4zhqqso17/vehicle_data_20240312.bag?rlkey=c7jkqlsbcahjj3v8u0u5c8dg8&st=p08znh81&dl=0), [GT](https://www.dropbox.com/scl/fo/ge71jwjc1adu1zih1gn99/AOaRj7gDkGtpa_n3s8RLJn4?rlkey=0t6ghp4kky6xpc3j1wugn3ram&st=yardhm86&dl=0), [onboard GNSS](https://www.dropbox.com/scl/fi/3dwrbxenf8liqbdl1l42g/onboard_gnss.obs?rlkey=dhr7q0a2mbt2bb29n6vs0gdt8&st=vs5h2dxy&dl=0)|
+| vehicle_data_20240312 | 240s | 3.0 GB | [ROSBAG](https://www.dropbox.com/scl/fi/zs47pwwlqsmy4zhqqso17/vehicle_data_20240312.bag?rlkey=c7jkqlsbcahjj3v8u0u5c8dg8&st=p08znh81&dl=0), [onboard GNSS](https://www.dropbox.com/scl/fi/3dwrbxenf8liqbdl1l42g/onboard_gnss.obs?rlkey=dhr7q0a2mbt2bb29n6vs0gdt8&st=vs5h2dxy&dl=0), [GT](https://www.dropbox.com/scl/fo/ge71jwjc1adu1zih1gn99/AOaRj7gDkGtpa_n3s8RLJn4?rlkey=0t6ghp4kky6xpc3j1wugn3ram&st=yardhm86&dl=0)|
 
 The topics within the rosbag are listed below:
 | topic | type | frequency | description |
