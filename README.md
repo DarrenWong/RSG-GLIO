@@ -4,6 +4,8 @@ This repo will contains the data of  our submitted paper: **Roadside GNSS Aided 
 
 ## News
 
+**10 Oct 2025**: The onboard and roadside GNSS data is online!
+
 **16 June 2025**: We are pleased to share that our paper has been accepted to IEEE IROS 2025. We are currently organizing our data and will be releasing it soon!
 
 
