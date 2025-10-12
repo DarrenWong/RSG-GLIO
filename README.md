@@ -56,7 +56,7 @@ To be added
 
 ## Run data 
 
-You can run the baseline based on the [GLIO](https://github.com/XikunLiu-huskit/GLIO) and [config](config/config_urban_sc_0312_GLIO.yaml)
+You can run the baseline based on the [GLIO](https://github.com/XikunLiu-huskit/GLIO) and this [config](config/config_urban_sc_0312_GLIO.yaml)
 
 ## Acknowledge
 The authors would like to express their thanks to Xikun Liu from PolyU and Alpamys Urtay from ASTRI for their kind help in this research. Thanks for [GLIO](https://github.com/XikunLiu-huskit/GLIO) (Liu, X., Wen, W., & Hsu, L. T. (2023). Glio: Tightly-coupled gnss/lidar/imu integration for continuous and drift-free state estimation of intelligent vehicles in urban areas. IEEE Transactions on Intelligent Vehicles.)
